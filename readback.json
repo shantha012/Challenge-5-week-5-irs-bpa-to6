@@ -1,0 +1,25 @@
+{
+  "model": "course.learner_6q0kb.case_selection_model",
+  "model_description": "The case selection model gives each examination case a score, a relative risk indicator for training that the Lakeview examination group uses to compare cases, not a conclusion about any taxpayer.",
+  "aliases": {
+    "champion": "1"
+  },
+  "versions": [
+    {
+      "version": "1",
+      "run_id": "95c1b3efe00e4f52a268e74cd41f56b2",
+      "description": "This version, the one champion names now, was trained on the course's training table using week 4's features."
+    },
+    {
+      "version": "2",
+      "run_id": "d9f29ff3927247afa2bdb483678d4963",
+      "description": "Version 2 is not in use. It missed 5 returns with an empty deduction line that version 1 selected. champion is back on version 1."
+    },
+    {
+      "version": "3",
+      "run_id": "7bb34a28964d46dfbf8ea35b5ef1d345",
+      "description": "Version 3 selected 8 cases out of the 15 returns where the examination found that the tax was wrong. It missed 6 cases which reported other income (line 8) above $15,000. Of the 8 selected, only one does. Version 3 was trained without the other income field. The 6 case IDs missed were: CS-2026-0412, CS-2026-0419, CS-2026-0423, CS-2026-0431, CS-2026-0436 and CS-2026-0440. Version 1 selected 14 of the 15. Champion is back to Version 1."
+    }
+  ],
+  "read_at": "2026-12-11T16:51:37+00:00"
+}
